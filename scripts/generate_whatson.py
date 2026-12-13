@@ -846,7 +846,7 @@ try:
         "Dropbox-API-Arg":
             json.dumps({
                 "path":
-                    "TKO Whats On Guide/TKO - Whats On Guide.mp3",
+                    "/Radio/WhatsOn/whatson_latest.mp3",
                 "mode":
                     "overwrite",
                 "autorename":
